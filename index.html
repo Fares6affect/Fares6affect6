@@ -1,0 +1,208 @@
+<!DOCTYPE HTML>
+<html lang="ru">
+<head>
+    <title>Задание№6</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <script charset="utf-8" src="scripts.js" defer></script>
+    <meta http-equiv="content-type" content="text/html" ;charset="utf-8">
+</head>
+<body>
+    <div>
+        <header>
+            <img id="logo" src="Letter.png" alt="Лого">
+            <h1>Задание№5</h1>
+        </header>
+        <nav>
+            <a href="#hyperlinks">Список гиперссылок</a> <a href="#table">Таблица</a> <a href="#form">Форма</a> <a href="#Calculator">Калькулятор</a>
+        </nav>
+    </div>
+    <main>
+        <article id="hyperlinks">
+            <h3>Гиперссылки</h3>
+            <article>
+                <ul>
+                    <li><a href="http://kubsu.ru"> Абсолютная на главную страницу kubsu.ru (HTTP)</a></li>
+                    <li><a href="https://kubsu.ru"> Абсолютная на главную страницу kubsu.ru (HTTPS)</a></li>
+                    <li><a href="https://kubsu.ru"><img src="Flower.jpg" alt="Flower" style="width: 200px;"></a> Ссылка-изображение </li>
+                    <li>
+                        Ссылки из прямоугольных и круглых областей картинки (HTML-тег map)<br>
+                        <img src="Flower.jpg" usemap="#imageMap" style="width: 200px;">
+                        <map name="imageMap">
+                            <area shape="rect" coords="20,20,40,30" href="https://kubsu.ru" alt="Прямоугольная область">
+                            <area shape="circle" coords="150,50,25" href="https://kubsu.ru" alt="Круглая область">
+                        </map>
+                    </li>
+                    <li><a href="/abiturient"> Сокращенная ссылка на внутреннюю страницу</a></li>
+                    <li><a href="/"> Cокращённая ссылка на главную</a></li>
+                    <li><a href="#form"> Ссылка на фрагмент текущей страницы</a></li>
+                    <li><a href="https://www.kubsu.ru/ru/education/schedule?type=group&faculty=1&course=2"> Ссылка с тремя параметрами в URL</a></li>
+                    <li><a href="https://www.kubsu.ru/ru/eios/course/view.php?id=1234"> С параметром id в URL</a></li>
+                    <li><a href="page.html"> Относительная на страницу в текущем каталоге</a></li>
+                    <li><a href="about/page.html"> Относительная на страницу в каталоге about</a></li>
+                    <li><a href="../page.html"> Относительная на страницу в каталоге уровнем выше</a></li>
+                    <li><a href="../../page.html"> Относительная на страницу в каталоге двумя уровнями выше</a></li>
+                    <li> Контекстная в тексте абзаца: Больше вы можете узнать на <a href="https://kubsu.ru"> сайте</a> </li>
+                    <li><a href="https://kubsu.ru#section"> Ссылка на фрагмент страницы стороннего сайта</a></li>
+                    <li><a href=""> Ссылка с пустым href</a></li>
+                    <li><a> Ссылка без href</a></li>
+                    <li><a href="https://www.kubsu.ru" rel="nofollow"> Запрещена для перехода поисковикам</a></li>
+                    <li><a href="https://www.kubsu.ru" rel="noindex"> Запрещена для индексации поисковиками</a></li>
+                    <li>
+                        Нумерованный список с title:
+                        <ol>
+                            <li><a href="https://www.kubsu.ru/ru/employees" title="Ссылка на сайт университета"> Ссылка 1</a></li>
+                            <li><a href="https://www.kubsu.ru/ru/timetable" title="Ссылка на сайт университета"> Ссылка 2 </a></li>
+                        </ol>
+                    </li>
+                    <li><a href="ftp://user:password@ftp.example.com/file.txt"> Ссылка на файл на сервере FTP с авторизацией </a></li>
+                </ul>
+            </article>
+        </article>
+        <article id="table">
+            <h3>Таблица</h3>
+            <table>
+                <caption><h3>Заголовок таблицы</h3></caption>
+                <thead>
+                    <tr>
+                        <th>Колонка №1</th>
+                        <th>Колонка №2</th>
+                        <th>Колонка №3</th>
+                        <th>Колонка №4</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Ячейка 1.1</td>
+                        <td colspan="2">Ячейка 1.2-3</td>
+                        <td>Ячейка 1.4</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="5">Ячейка 2-6.1</td>
+                        <td>Ячейка 2.2</td>
+                        <td>Ячейка 2.3</td>
+                        <td rowspan="5">Ячейка 2-6.4</td>
+                    </tr>
+                    <tr>
+                        <td>Ячейка 3.2</td>
+                        <td>Ячейка 3.3</td>
+                    </tr>
+                    <tr>
+                        <td>Ячейка 4.2</td>
+                        <td>Ячейка 4.3</td>
+
+                    </tr>
+                    <tr>
+                        <td>Ячейка 5.2</td>
+                        <td>Ячейка 5.3</td>
+                    </tr>
+                    <tr>
+                        <td>Ячейка 6.2</td>
+                        <td>Ячейка 6.3</td>
+                    </tr>
+                    <tr>
+                        <td>Ячейка 7.1</td>
+                        <td colspan="2">Ячейка 7.2-3</td>
+                        <td>Ячейка 7.4</td>
+                    </tr>
+                </tbody>
+            </table>
+        </article>
+        <article id="form">
+            <h3>Форма</h3>
+            <form action="URl_отправки_данных" method="POST" address="">
+                <label>
+                    ФИО<br />
+                    <input id="fullname" name="fullname" type="text"><br />
+                </label>
+                <label>
+                    Телефон<br />
+                    <input id="phone" name="phone" type="tel"><br />
+                </label>
+                <label>
+                    E‑mail<br />
+                    <input id="email" name="email" type="email"><br />
+                </label>
+                <label>
+                    Дата рождения<br />
+                    <input id="birthday" name="birthday" type="date"><br />
+                </label>
+                Пол
+                <label><br /><input type="radio" name="gender" value="male" required> Мужской</label>
+                <label><input type="radio" name="gender" value="female"> Женский</label><br />
+
+                <label>Любимый язык программирования (можно выбрать несколько)</label><br />
+                <select multiple="multiple">
+                    <option value="Pascal">Pascal</option>
+                    <option value="C">C</option>
+                    <option value="C++">C++</option>
+                    <option value="JavaScript">JavaScript</option>
+                    <option value="PHP">PHP</option>
+                    <option value="Python">Python</option>
+                    <option value="Java">Java</option>
+                    <option value="Haskel">Haskel</option>
+                    <option value="Clojure">Clojure</option>
+                    <option value="Prolog">Prolog</option>
+                    <option value="Scala">Scala</option>
+                </select><br />
+
+                <label>
+                    Биография:<br />
+                    <textarea id="bio"></textarea>
+                </label><br /><br />
+
+                <label>
+                    <input id="mkn" type="checkbox" name="check" />
+                    Ознакомлен
+                </label><br />
+
+                <button type="submit">Сохранить</button>
+            </form>
+        </article>
+        <article id="Calculator">
+            <h3>Калькулятор</h3>
+            <div>
+                <form>
+                    <label>Тип услуги:</label>
+                    <select name="prodType">
+                        <option value="1">Продукт 1</option>
+                        <option value="2">Продукт 2</option>
+                        <option value="3">Продукт 3</option>
+                    </select><br />
+
+                    <div id="listofser">
+                        <select name="prodOptions">
+                            <option value="option1">Опция 1</option>
+                            <option value="option2">Опция 2</option>
+                            <option value="option3">Опция 3</option>
+                        </select>
+                    </div>
+
+                    <div id="checkboxes" style="display: none;">
+                        <label><input type="checkbox" name="prop1" value="prop1"> Свойство 1</label>
+                        <label><input type="checkbox" name="prop2" value="prop2"> Свойство 2</label>
+                        <label><input type="checkbox" name="prop3" value="prop3"> Свойство 3</label>
+                    </div>
+
+                    <label>
+                        Количество:
+                        <input id="Count" type="number" value="1" min="1">
+                    </label>
+                </form>
+
+                <div id="radios">
+                    <label><input type="radio" name="prodService" value="service1" checked> Услуга 1</label>
+                    <label><input type="radio" name="prodService" value="service2"> Услуга 2</label>
+                    <label><input type="radio" name="prodService" value="service3"> Услуга 3</label>
+                </div>
+
+                <div id="totalPrice">100</div>
+            </div>
+        </article>
+
+    </main>
+    <footer>
+        <spam>(с) Илья Жирнов</spam>
+    </footer>
+</body>
+</html>
+
